@@ -9,7 +9,6 @@ import "react-toastify/dist/ReactToastify.css";
 import { ThemeProvider, CssBaseline, Box } from "@mui/material";
 import { useSelector } from "react-redux";
 import theme from "./theme";
-
 import Navbar from "./components/Navbar";
 
 // Pages
